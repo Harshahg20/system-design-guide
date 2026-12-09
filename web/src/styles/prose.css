@@ -1,0 +1,73 @@
+/* Typography for rendered Markdown. Scoped under .prose. */
+.prose { font-size: 1.0313rem; line-height: 1.75; color: var(--c-text); max-width: var(--content-w); }
+
+.prose > :first-child { margin-top: 0; }
+.prose h1 { font-size: var(--fs-3xl); font-weight: 700; letter-spacing: -0.025em; margin: 0 0 var(--s-4); }
+.prose h2 {
+  font-size: var(--fs-xl); font-weight: 650; margin: var(--s-12) 0 var(--s-4);
+  padding-top: var(--s-6); border-top: 1px solid var(--c-border);
+  display: flex; align-items: baseline; gap: var(--s-2);
+}
+.prose h3 { font-size: var(--fs-lg); font-weight: 650; margin: var(--s-8) 0 var(--s-3); }
+.prose h4 { font-size: var(--fs-md); font-weight: 650; margin: var(--s-6) 0 var(--s-2); }
+.prose h5, .prose h6 { font-size: var(--fs-base); font-weight: 650; margin: var(--s-5) 0 var(--s-2); }
+
+/* heading anchor */
+.prose .anchor { opacity: 0; margin-left: var(--s-1); color: var(--c-faint); text-decoration: none; font-weight: 400; transition: opacity var(--dur-1); }
+.prose :is(h2, h3, h4):hover .anchor, .prose .anchor:focus-visible { opacity: 1; }
+
+.prose p { margin: var(--s-4) 0; }
+.prose strong { font-weight: 650; }
+.prose a { color: var(--accent); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose a:hover { text-decoration-color: currentColor; }
+
+.prose ul, .prose ol { margin: var(--s-4) 0; padding-left: var(--s-6); }
+.prose li { margin: var(--s-1) 0; padding-left: var(--s-1); }
+.prose li::marker { color: var(--accent); }
+.prose li > p { margin: var(--s-2) 0; }
+.prose li > ul, .prose li > ol { margin: var(--s-1) 0; }
+.prose input[type='checkbox'] { accent-color: var(--accent-solid); margin-right: var(--s-2); }
+
+.prose hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--s-10) 0; }
+
+/* inline code */
+.prose :not(pre) > code {
+  font-size: 0.86em; background: var(--c-code); border: 1px solid var(--c-border);
+  padding: 0.12em 0.4em; border-radius: var(--r-sm); word-break: break-word;
+}
+
+/* blockquote = callout */
+.prose blockquote {
+  margin: var(--s-5) 0; padding: var(--s-3) var(--s-5);
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0; color: var(--c-text);
+}
+.prose blockquote p { margin: var(--s-2) 0; white-space: pre-line; }
+.prose blockquote > :first-child { margin-top: 0; }
+.prose blockquote > :last-child { margin-bottom: 0; }
+
+/* tables */
+.table-wrap { margin: var(--s-5) 0; overflow-x: auto; border: 1px solid var(--c-border); border-radius: var(--r-md); background: var(--c-surface); }
+.prose table { border-collapse: collapse; width: 100%; font-size: var(--fs-sm); line-height: 1.55; }
+.prose th, .prose td { text-align: left; padding: var(--s-2) var(--s-4); vertical-align: top; border-bottom: 1px solid var(--c-border); }
+.prose th { position: sticky; top: 0; background: var(--c-surface2); font-weight: 650; font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.04em; color: var(--c-muted); white-space: nowrap; }
+.prose tbody tr:last-child td { border-bottom: 0; }
+.prose tbody tr:hover td { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
+.prose td code { white-space: nowrap; }
+
+.prose img { max-width: 100%; border-radius: var(--r-md); }
+
+/* syntax tokens (highlight.js classes → verified palette) */
+.hljs { color: var(--c-text); }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal, .hljs-meta .hljs-keyword { color: var(--syn-keyword); }
+.hljs-string, .hljs-regexp, .hljs-addition { color: var(--syn-string); }
+.hljs-number, .hljs-symbol, .hljs-bullet { color: var(--syn-number); }
+.hljs-comment, .hljs-quote, .hljs-deletion { color: var(--syn-comment); font-style: italic; }
+.hljs-title, .hljs-title.function_, .hljs-section { color: var(--syn-function); }
+.hljs-type, .hljs-built_in, .hljs-class .hljs-title, .hljs-title.class_ { color: var(--syn-type); }
+.hljs-attr, .hljs-attribute, .hljs-variable, .hljs-template-variable, .hljs-name, .hljs-meta { color: var(--syn-attr); }
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: 700; }
+
+/* per-section chrome for practice mode */
+.doc-section { position: relative; }

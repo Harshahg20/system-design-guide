@@ -1,0 +1,22 @@
+.controls { display: grid; gap: var(--s-4); }
+.fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: var(--s-2); }
+.legend { padding: 0; font-size: var(--fs-sm); font-weight: 600; color: var(--c-text); margin-bottom: var(--s-2); }
+.nodeList { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.nodeBtn { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 32px; padding: 0 var(--s-3); border: 1px solid var(--c-border); border-radius: var(--r-sm); background: var(--c-surface); color: var(--c-text); font: inherit; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; cursor: pointer; transition: border-color var(--dur-1) var(--ease); }
+.nodeBtn[aria-pressed='true'] { border-color: var(--accent-line); background: var(--accent-soft); font-weight: 700; box-shadow: inset 0 -2px 0 var(--accent-solid); }
+.ring { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.meta { margin: var(--s-3) 0 0; font-size: var(--fs-sm); color: var(--c-muted); line-height: 1.55; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--c-text); }
+.dist { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.distRow, .cmpRow { display: grid; grid-template-columns: 64px minmax(0, 1fr) 52px; gap: var(--s-3); align-items: center; font-size: var(--fs-sm); }
+.cmpRow { grid-template-columns: 112px minmax(0, 1fr) 56px; }
+.cmpLabel { color: var(--c-text); }
+.cmp { display: grid; gap: var(--s-3); }
+.distName { display: inline-flex; align-items: center; gap: var(--s-2); }
+.track { position: relative; height: 12px; border: 1px solid var(--c-border); background: var(--c-surface); border-radius: var(--r-sm); overflow: hidden; }
+.fill { height: 100%; transition: width var(--dur-2) var(--ease); }
+.hatch { background: repeating-linear-gradient(45deg, var(--accent-solid) 0 3px, var(--c-surface) 3px 6px); }
+.ideal { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed var(--c-text); }
+.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--c-text); }
+@media (max-width: 480px) { .cmpRow { grid-template-columns: 88px minmax(0, 1fr) 52px; } }
+@media (prefers-reduced-motion: reduce) { .fill, .nodeBtn { transition: none; } }

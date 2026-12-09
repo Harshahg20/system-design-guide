@@ -1,0 +1,31 @@
+.controls { display: grid; gap: var(--s-4); }
+.field { display: grid; gap: var(--s-2); }
+.fieldLabel { font-size: var(--fs-sm); font-weight: 600; color: var(--c-text); }
+.check { display: flex; gap: var(--s-2); align-items: flex-start; font-size: var(--fs-sm); color: var(--c-text); min-height: var(--hit); cursor: pointer; }
+.check input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent-solid); flex: none; }
+.servers { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.srv { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--s-3); align-items: center; padding-bottom: var(--s-3); border-bottom: 1px solid var(--c-border); }
+.srv:last-child { border-bottom: 0; padding-bottom: 0; }
+.srvName { display: flex; align-items: center; gap: var(--s-2); font-size: var(--fs-sm); color: var(--c-text); }
+.marker { flex: none; }
+.cap { font-size: var(--fs-xs); color: var(--c-muted); font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.bars { display: grid; gap: var(--s-1); min-width: 0; }
+.barRow { display: grid; grid-template-columns: 56px minmax(0, 1fr) 84px; gap: var(--s-2); align-items: center; font-size: var(--fs-xs); }
+.barLabel { color: var(--c-muted); }
+.track { height: 10px; border: 1px solid var(--c-border); background: var(--c-surface); border-radius: var(--r-sm); overflow: hidden; }
+.fill { height: 100%; transition: width var(--dur-2) var(--ease); }
+.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--c-text); }
+.meta { margin: var(--s-3) 0 0; font-size: var(--fs-sm); color: var(--c-muted); }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: var(--s-2) var(--s-3); text-align: right; border-bottom: 1px solid var(--c-border); white-space: nowrap; }
+.table th:first-child { text-align: left; font-weight: 600; }
+.table thead th { color: var(--c-muted); font-weight: 600; font-size: var(--fs-xs); }
+.current th, .current td { background: var(--accent-soft); }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 480px) {
+  .srv { grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
+  .barRow { grid-template-columns: 52px minmax(0, 1fr) 76px; }
+}
+@media (prefers-reduced-motion: reduce) { .fill { transition: none; } }

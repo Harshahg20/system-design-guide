@@ -1,0 +1,14 @@
+.card { position: relative; display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5); border: 1px solid var(--c-border); border-radius: var(--r-lg); background: var(--c-surface); color: var(--c-text); text-decoration: none; box-shadow: var(--shadow-1); overflow: hidden; transition: border-color var(--dur-2) var(--ease), box-shadow var(--dur-2) var(--ease), transform var(--dur-2) var(--ease); }
+.card::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--accent-solid); }
+.card:hover { border-color: var(--accent-line); box-shadow: var(--shadow-2); transform: translateY(-1px); }
+.top { display: flex; align-items: center; justify-content: space-between; }
+.arrow { color: var(--c-faint); transition: color var(--dur-2), transform var(--dur-2) var(--ease); }
+.card:hover .arrow { color: var(--accent); transform: translate(2px, -2px); }
+.title { margin: 0; font-size: var(--fs-lg); font-weight: 650; letter-spacing: -0.01em; }
+.desc { margin: 0; font-size: var(--fs-sm); line-height: 1.55; color: var(--c-muted); }
+.back { display: inline-flex; align-items: center; gap: 6px; margin-bottom: var(--s-5); font-size: var(--fs-sm); color: var(--c-muted); text-decoration: none; }
+.back:hover { color: var(--accent); }
+.related { display: inline-flex; align-items: center; gap: 6px; min-height: var(--hit); padding: 0 var(--s-4); border: 1px solid var(--c-border-strong); border-radius: var(--r-md); background: var(--c-surface); font-size: var(--fs-sm); font-weight: 600; color: var(--c-text); text-decoration: none; }
+.related:hover { border-color: var(--accent-line); background: var(--accent-soft); color: var(--accent); }
+.loading { padding: var(--s-12); text-align: center; color: var(--c-muted); }
+@media (prefers-reduced-motion: reduce) { .card, .arrow { transition: none; } .card:hover { transform: none; } }

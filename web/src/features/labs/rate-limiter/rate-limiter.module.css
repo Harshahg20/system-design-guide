@@ -1,0 +1,30 @@
+.controls { display: grid; gap: var(--s-4); min-width: 0; }
+.group { display: grid; gap: var(--s-2); min-width: 0; }
+.groupLabel { font-size: var(--fs-xs); font-weight: 600; color: var(--c-muted); letter-spacing: 0.02em; }
+.seg { min-width: 0; }
+.seg [role='radiogroup'] { display: flex; flex-wrap: wrap; }
+.note { margin: 0; font-size: var(--fs-xs); color: var(--c-muted); line-height: 1.55; }
+.hint { font-size: var(--fs-xs); color: var(--c-faint); }
+.status { margin: 0; min-height: 1.4em; font-size: var(--fs-xs); color: var(--c-muted); font-variant-numeric: tabular-nums; }
+
+.chartBox { width: 100%; min-width: 0; overflow: hidden; }
+.svg { display: block; max-width: 100%; font-variant-numeric: tabular-nums; }
+.axis { font-size: 11px; fill: var(--c-muted); font-family: var(--font-mono); }
+.axisStrong { font-size: 11px; fill: var(--c-danger); font-family: var(--font-mono); font-weight: 600; }
+.lane { fill: var(--c-surface2); stroke: var(--c-border); stroke-width: 1; }
+.frame { fill: none; stroke: var(--c-border); stroke-width: 1; }
+.grid { stroke: var(--c-border); stroke-width: 1; }
+.bound { stroke: var(--c-border-strong); stroke-width: 1; stroke-dasharray: 2 3; }
+.tick { stroke: var(--c-border-strong); stroke-width: 1; }
+
+.legend { list-style: none; margin: var(--s-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); font-size: var(--fs-xs); color: var(--c-muted); }
+.legend li { display: inline-flex; align-items: center; gap: var(--s-2); }
+
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.table th, .table td { text-align: left; padding: var(--s-2) var(--s-3); border-bottom: 1px solid var(--c-border); white-space: nowrap; }
+.table thead th { font-size: var(--fs-xs); color: var(--c-muted); font-weight: 600; }
+.table tbody th { font-weight: 600; color: var(--c-text); }
+.table tr[data-current='true'] { background: var(--accent-soft); }
+.cur { font-weight: 500; color: var(--accent); }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

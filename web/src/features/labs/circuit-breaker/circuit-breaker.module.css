@@ -1,0 +1,29 @@
+.controls { display: grid; gap: var(--s-5); min-width: 0; }
+.group { display: grid; gap: var(--s-3); min-width: 0; }
+.group [role='radiogroup'] { display: flex; flex-wrap: wrap; }
+.groupLabel { font-size: var(--fs-xs); font-weight: 600; color: var(--c-muted); letter-spacing: 0.02em; }
+.hint { font-size: var(--fs-xs); color: var(--c-faint); font-variant-numeric: tabular-nums; }
+.note { margin: var(--s-3) 0 0; font-size: var(--fs-xs); color: var(--c-muted); line-height: 1.55; }
+
+.chartBox { width: 100%; min-width: 0; overflow: hidden; }
+.svg { display: block; max-width: 100%; font-variant-numeric: tabular-nums; }
+.axis { font-size: 11px; fill: var(--c-muted); font-family: var(--font-mono); }
+.frame { fill: none; stroke: var(--c-border); stroke-width: 1; }
+.nodeName { font-size: 13px; font-weight: 600; fill: var(--c-muted); }
+.nodeNameCur { font-size: 13px; font-weight: 700; fill: var(--c-text); }
+.nodeSub { font-size: 11px; fill: var(--c-muted); font-family: var(--font-mono); }
+.nodeTag { font-size: 10px; font-weight: 700; letter-spacing: 0.06em; fill: var(--accent); }
+.edgeNum { font-size: 11px; font-weight: 700; fill: var(--c-text); }
+.pop { transform-box: fill-box; transform-origin: center; animation: pop var(--dur-2) var(--ease); }
+@keyframes pop { from { transform: scale(0.96); } to { transform: scale(1); } }
+
+.edges { margin: var(--s-3) 0 0; padding: 0; list-style: none; display: grid; gap: var(--s-1); font-size: var(--fs-xs); color: var(--c-muted); line-height: 1.5; }
+.edges b { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-right: var(--s-2); border: 1px solid var(--c-border-strong); border-radius: 50%; color: var(--c-text); font-size: 11px; }
+
+.strip { display: flex; flex-wrap: wrap; gap: 2px; min-height: 22px; align-items: center; }
+.cell { display: inline-grid; place-items: center; width: 18px; height: 18px; }
+.legend { list-style: none; margin: var(--s-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); font-size: var(--fs-xs); color: var(--c-muted); }
+.legend li { display: inline-flex; align-items: center; gap: var(--s-2); }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }

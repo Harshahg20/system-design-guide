@@ -1,0 +1,23 @@
+.controls { display: grid; gap: var(--s-4); }
+.presets { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.sep { height: 1px; background: var(--c-border); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: var(--s-2) var(--s-3); text-align: right; border-bottom: 1px solid var(--c-border); white-space: nowrap; }
+.table thead th { color: var(--c-muted); font-weight: 600; font-size: var(--fs-xs); }
+.table tbody th { text-align: left; font-weight: 600; color: var(--c-text); }
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: 0; }
+.sel th, .sel td { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.sel th { box-shadow: inset 3px 0 0 var(--accent-solid); }
+.diagram { overflow-x: auto; border: 1px solid var(--c-border); border-radius: var(--r-md); background: var(--c-surface2); padding: var(--s-3); }
+.svg { display: block; width: 100%; height: auto; }
+.legend { margin: var(--s-2) 0 0; font-size: var(--fs-xs); color: var(--c-muted); }
+.groups { list-style: none; margin: var(--s-4) 0 0; padding: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.group { border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--s-3); display: grid; gap: var(--s-3); min-width: 0; }
+.gHead { display: flex; align-items: center; gap: var(--s-2); }
+.gName { font-size: var(--fs-base); }
+.gEff { flex: 1; font-size: var(--fs-xs); color: var(--c-muted); font-variant-numeric: tabular-nums; text-align: right; }
+.gFields { display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+.p { margin: 0; font-size: var(--fs-sm); color: var(--c-muted); line-height: 1.6; }
+.num { color: var(--c-text); font-variant-numeric: tabular-nums; }

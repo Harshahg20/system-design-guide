@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+web/public/content/
+web/src/generated/
+web/src/styles/generated-palettes.css

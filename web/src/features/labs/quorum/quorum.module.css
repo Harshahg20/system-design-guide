@@ -1,0 +1,23 @@
+.controls { display: grid; gap: var(--s-4); }
+.presets { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.sep { height: 1px; background: var(--c-border); }
+.banner { margin: 0; font-size: var(--fs-base); line-height: 1.6; color: var(--c-muted); }
+.banner strong { color: var(--c-text); font-family: var(--font-mono); }
+.nodes { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 120px), 1fr)); }
+.node { border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--s-3); display: grid; gap: var(--s-2); justify-items: start; background: var(--c-surface); transition: border-color 160ms ease, background-color 160ms ease; min-width: 0; }
+.node.hit { border-color: var(--accent-solid); background: var(--accent-soft); }
+.node.down { border-style: dashed; background: var(--c-surface2); color: var(--c-muted); }
+.nHead { display: flex; justify-content: space-between; gap: var(--s-2); width: 100%; font-size: var(--fs-xs); }
+.nName { color: var(--c-muted); }
+.state { font-weight: 700; color: var(--c-text); }
+.down .state::before { content: '✕ '; }
+.node:not(.down) .state::before { content: '● '; color: var(--accent); }
+.ver { font-family: var(--font-mono); font-size: var(--fs-xl); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--c-text); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--s-1); min-height: 20px; }
+.tag, .tagHit { font-size: var(--fs-xs); font-weight: 600; padding: 1px var(--s-2); border-radius: var(--r-pill); border: 1px solid var(--c-border-strong); color: var(--c-muted); }
+.tagHit { border-color: var(--accent-line); color: var(--accent); }
+.result { margin: 0 0 var(--s-3); padding: var(--s-3); border: 1px solid var(--accent-line); background: var(--accent-soft); border-radius: var(--r-md); font-size: var(--fs-sm); color: var(--c-text); }
+.result.bad { border-color: var(--c-danger); background: var(--c-danger-soft); color: var(--c-danger); }
+.log { margin: 0; padding-left: var(--s-5); display: grid; gap: var(--s-1); font-size: var(--fs-sm); color: var(--c-muted); }
+.kind { font-family: var(--font-mono); font-size: var(--fs-xs); font-weight: 700; color: var(--c-text); }
+.empty { margin: 0; font-size: var(--fs-sm); color: var(--c-muted); }

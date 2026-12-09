@@ -1,0 +1,7 @@
+.head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s-4) var(--s-8); margin-bottom: var(--s-8); padding-bottom: var(--s-6); border-bottom: 1px solid var(--c-border); }
+.text { min-width: 0; max-width: 62ch; }
+.eyebrow { display: flex; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.title { margin: 0; font-size: var(--fs-3xl); line-height: var(--lh-tight); font-weight: 700; letter-spacing: -0.025em; text-wrap: balance; }
+.desc { margin: var(--s-3) 0 0; font-size: var(--fs-md); line-height: var(--lh-body); color: var(--c-muted); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+@media (max-width: 560px) { .title { font-size: var(--fs-2xl); } }
